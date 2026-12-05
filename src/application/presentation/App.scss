@@ -1,0 +1,92 @@
+@import url('../../fonts/Montserrat/stylesheet.css');
+
+html {
+  font-size: 62.5%;
+}
+
+html,
+body {
+  font-family: 'Montserrat', sans-serif;
+  font-style: normal;
+  position: relative;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  font-size: 62.5%;
+}
+input,
+button,
+textarea {
+  font-family: 'Montserrat', sans-serif;
+  font-style: normal;
+  appearance: none;
+  -moz-appearance: none;
+  -webkit-appearance: none;
+  &::placeholder {
+    color: #787878;
+  }
+}
+p {
+  margin-top: 1.2rem;
+  margin-bottom: 1.2rem;
+}
+a {
+  color: #9747ff;
+  text-decoration: none;
+  &:hover {
+    color: #a766fd;
+  }
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+#__next {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+
+@media screen and (min-width: 769px) {
+  * {
+    &::-webkit-scrollbar-track {
+      border-radius: 10px;
+      background-color: #000000;
+    }
+
+    &::-webkit-scrollbar {
+      width: 5px;
+      background-color: #000000;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      border-radius: 10px;
+      background-color: #bebebe;
+    }
+  }
+}
+
+@media (max-width: 1200px) {
+  html,
+  body {
+    font-size: 53.5%;
+  }
+}
+@media (max-width: 1000px) {
+  html,
+  body {
+    font-size: 43.5%;
+  }
+}
+
+@media (max-width: 768px) {
+  html,
+  body {
+    font-size: 62.5%;
+  }
+}
