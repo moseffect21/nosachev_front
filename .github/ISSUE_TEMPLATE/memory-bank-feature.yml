@@ -1,0 +1,39 @@
+# MEMORY-BANK-CLI GITHUB ADAPTER START: feature sha256:36f65d459929d30dc430176cc81809ccd30d016f4e6dbc37063fe5c334d1ea30
+name: Memory Bank Feature
+description: Request a delivery unit through Feature Flow.
+title: "[feature] "
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected outcome
+    validations:
+      required: true
+  - type: input
+    id: feature_or_epic
+    attributes:
+      label: Feature or epic identifier
+      description: Provide the FT-* package, EP-* package, or routing decision.
+    validations:
+      required: true
+  - type: textarea
+    id: canonical_owner_docs
+    attributes:
+      label: Canonical feature owner documents
+      description: Link brief.md and, when applicable, design.md, implementation-plan.md and ADRs.
+    validations:
+      required: true
+  - type: input
+    id: validation_profile
+    attributes:
+      label: Validation profile
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance_evidence
+    attributes:
+      label: Acceptance and evidence contract
+      description: Link acceptance scenarios, checks and required evidence from the feature brief.
+    validations:
+      required: true
+# MEMORY-BANK-CLI GITHUB ADAPTER END: feature

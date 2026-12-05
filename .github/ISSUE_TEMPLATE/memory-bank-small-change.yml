@@ -1,0 +1,32 @@
+# MEMORY-BANK-CLI GITHUB ADAPTER START: small-change sha256:0ebf7ed85b8d5b67e9a89b6affca6e407dec99285e098e2f35b49a9d0668b318
+name: Memory Bank Small Change
+description: Request a locally bounded change through the Small Change flow.
+title: "[small-change] "
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected outcome
+    validations:
+      required: true
+  - type: textarea
+    id: routing_record
+    attributes:
+      label: Small Change routing record
+      description: State why the Small Change predicates apply and link the issue/task routing record.
+    validations:
+      required: true
+  - type: input
+    id: validation_profile
+    attributes:
+      label: Validation profile
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Concrete verification evidence
+      description: List the checks and evidence required for this local change.
+    validations:
+      required: true
+# MEMORY-BANK-CLI GITHUB ADAPTER END: small-change
