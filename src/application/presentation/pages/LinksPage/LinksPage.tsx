@@ -19,7 +19,7 @@ export async function getLinksPageServerSideProps() {
 
     const links = Object.values(linksResponse)
     const partners = partnersResponse.map(partner =>
-      pickParamsFromObject(partner, ['id', 'name', 'photo']),
+      pickParamsFromObject(partner, ['id', 'name', 'photo', 'url']),
     )
 
     return {
@@ -56,7 +56,7 @@ export default function LinksPage({ links, partners }: LinksPageProps) {
             </div>
             <div className={s.info}>
               <div className={s.title}>Влад Носачев</div>
-              <div className={s.subtitle}>Носачев</div>
+              <div className={s.subtitle}>nosachev.online</div>
             </div>
           </div>
           <div className={s.separator}></div>

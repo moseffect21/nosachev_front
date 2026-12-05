@@ -3,6 +3,7 @@ export type Partner = {
   description?: string | null
   name: string
   photo: string | null
+  url?: string | null
   short_desc?: string | null
   show_main?: boolean
   created_at?: string
