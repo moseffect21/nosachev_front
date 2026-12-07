@@ -10,7 +10,7 @@ node -v
 yarn
 yarn build
 pm2 delete "nosachev"
-pm2 start npm --name "nosachev" -- start
+pm2 start npm --name "nosachev" -- start -- -p 3001
 echo 'Done'
 
 END_TIME=$(date +%s)
